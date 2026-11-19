@@ -26,6 +26,7 @@
         { "kw": "سقف کاذب فلزی برای بیمارستان", "intent": "commercial", "priority": 2 },
         { "kw": "سقف کاذب فرودگاه", "intent": "commercial", "priority": 2 },
         { "kw": "نوسازی ترمینال فرودگاه", "intent": "informational", "priority": 2, "note": "Added 2026-11-10 from news: Mehrabad T2 transit hall renovation past 90%, T4 & T6 back in service (Mehr News)." },
+        { "kw": "نوسازی بیمارستان", "intent": "informational", "priority": 2, "note": "Added 2026-11-19 from news: Deputy Health Minister says half of Iran's hospitals are unsafe and need renovation/rebuild (IRIB); renovated OR wing opened in Firoozabad; Hamedan 1,000-bed hospital entering construction." },
         { "kw": "سقف کاذب آکوستیک", "intent": "informational", "priority": 1 }
       ]
     },
