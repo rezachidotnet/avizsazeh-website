@@ -92,7 +92,8 @@
         { "kw": "نمای اکسپندد متال", "intent": "commercial", "priority": 2 },
         { "kw": "سقف پارکینگ", "intent": "commercial", "priority": 2 },
         { "kw": "سقف پارکینگ طبقاتی", "intent": "commercial", "priority": 2, "note": "Added 2026-10-31 from news: Tehran plans multi-storey car parks at 664 locations." },
-        { "kw": "سقف کاذب ایستگاه مترو", "intent": "commercial", "priority": 3 }
+        { "kw": "سقف کاذب ایستگاه مترو", "intent": "commercial", "priority": 3 },
+        { "kw": "نمای توری فلزی", "intent": "commercial", "priority": 3, "note": "Added 2026-12-19 from news: 3,000-space multi-level car park started at the Abdolazim shrine, eighth Tehran multi-level parking project, three more due by year end (YJC, 23 Azar 1405). Used as secondary keyword in expanded-metal-facade-car-park." }
       ]
     }
   ],
