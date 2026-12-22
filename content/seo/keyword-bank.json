@@ -77,7 +77,8 @@
         { "kw": "سقف بافل طرح چوب", "intent": "commercial", "priority": 2 },
         { "kw": "آکوستیک کلاس درس", "intent": "informational", "priority": 2 },
         { "kw": "سقف بافل موجی", "intent": "informational", "priority": 3 },
-        { "kw": "سقف سالن ورزشی", "intent": "informational", "priority": 2, "note": "Added 2026-11-22 from news: IRIB — heating/cooling standardisation of 72 school sports halls in Sistan and Baluchestan entered implementation; Velayat multipurpose hall opened in Nasimshahr. Used as secondary keyword in baffle-ceiling-sports-hall." }
+        { "kw": "سقف سالن ورزشی", "intent": "informational", "priority": 2, "note": "Added 2026-11-22 from news: IRIB — heating/cooling standardisation of 72 school sports halls in Sistan and Baluchestan entered implementation; Velayat multipurpose hall opened in Nasimshahr. Used as secondary keyword in baffle-ceiling-sports-hall." },
+        { "kw": "آکوستیک دفتر باز", "intent": "informational", "priority": 2, "note": "Added 2026-12-22 from trend: workplace acoustics (Interaction, Feb 2026, citing a 2025 NBS survey; EAA Forum Acusticum, Sept 2026, open-plan ceiling case study). Used as secondary keyword in acoustic-baffle-open-plan-office." }
       ]
     },
     {
